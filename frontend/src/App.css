@@ -1,0 +1,260 @@
+.profile-page {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background: #f8fafc;
+  color: #1e293b;
+  font-family:
+    system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.profile-header {
+  text-align: center;
+  padding: 48px 20px 32px;
+}
+
+.profile-header h1 {
+  font-size: 48px;
+  font-weight: 800;
+  margin: 0 0 8px;
+  color: #0f172a;
+  letter-spacing: -1px;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 16px;
+  padding-top: 5px;
+  margin: 0 0 24px;
+}
+
+.datetime {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.datetime .date,
+.datetime .clock {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.profile-main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0 20px 40px;
+}
+
+.profile-card {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 48px;
+  align-items: start;
+  background: #fff;
+  border-radius: 32px;
+  padding: 48px;
+  max-width: 820px;
+  width: 100%;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 24px 48px -12px rgba(15, 23, 42, 0.12);
+}
+
+.profile-image {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-image img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.2);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.profile-image img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 16px 32px -8px rgba(15, 23, 42, 0.28);
+}
+
+.profile-info h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0 0 24px;
+  color: #0f172a;
+}
+
+.info-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px;
+  display: grid;
+  gap: 16px;
+}
+
+.info-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 16px;
+  background: #f8fafc;
+  border-radius: 14px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #334155;
+  border: 1px solid transparent;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.info-list li:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  transform: translateX(4px);
+}
+
+.info-list li .icon {
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.info-list li strong {
+  color: #0f172a;
+  margin-right: 4px;
+}
+
+.contact-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 16px 28px;
+  border-radius: 14px;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.2s ease,
+    box-shadow 0.25s ease;
+  box-shadow: 0 8px 16px -4px rgba(37, 99, 235, 0.35);
+}
+
+.contact-button:hover {
+  background: #f59e0b;
+  color: #0f172a;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px -4px rgba(245, 158, 11, 0.45);
+}
+
+.contact-button:active {
+  transform: translateY(0);
+}
+
+.profile-footer {
+  text-align: center;
+  padding: 28px 20px;
+  color: #64748b;
+  font-size: 14px;
+  background: #fff;
+  border-top: 1px solid #e2e8f0;
+}
+
+@media (max-width: 768px) {
+  .profile-card {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 32px;
+    padding: 32px 24px;
+  }
+
+  .profile-header h1 {
+    font-size: 36px;
+  }
+
+  .info-list li {
+    text-align: left;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .profile-page {
+    background: #0f172a;
+    color: #e2e8f0;
+  }
+
+  .profile-header h1 {
+    color: #f8fafc;
+  }
+
+  .subtitle {
+    color: #94a3b8;
+  }
+
+  .datetime .date,
+  .datetime .clock,
+  .profile-card {
+    background: #1e293b;
+    border-color: #334155;
+    color: #e2e8f0;
+  }
+
+  .profile-info h2,
+  .info-list li strong {
+    color: #f8fafc;
+  }
+
+  .info-list li {
+    background: #334155;
+    color: #cbd5e1;
+  }
+
+  .info-list li:hover {
+    background: #475569;
+    border-color: #64748b;
+  }
+
+  .profile-footer {
+    background: #0f172a;
+    color: #94a3b8;
+    border-top-color: #334155;
+  }
+
+  .profile-image img {
+    border-color: #334155;
+  }
+}
